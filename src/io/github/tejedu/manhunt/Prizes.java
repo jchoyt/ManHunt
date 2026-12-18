@@ -33,7 +33,7 @@ public class Prizes
         // Material.BLUE_ICE,
         // Material.BLUE_ORCHID,
         // Material.BONE_BLOCK,
-        // Material.BOOK,
+        Material.BOOK,
         // Material.BOOKSHELF,
         // Material.BRAIN_CORAL_BLOCK,
         // Material.BRAIN_CORAL_FAN,
@@ -776,6 +776,7 @@ public class Prizes
 
     public static List<Material> overworldEnchantableList = (List<Material>)Arrays.asList(
         Material.ARROW,
+        Material.BOOK,
         Material.BOW,
         Material.CHAINMAIL_BOOTS,
         Material.CHAINMAIL_CHESTPLATE,
